@@ -1,0 +1,529 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --orange: #f28c28;
+    --orange-dark: #df7415;
+    --grey-bg: #f1f1f1;
+    --grey: #e5e5e5;
+    --dark: #292929;
+    --muted: #777;
+    --white: #ffffff;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Nunito', sans-serif;
+    background: var(--grey-bg);
+    color: var(--dark);
+}
+
+/* NAVBAR */
+
+.navbar {
+    background: white;
+    min-height: 90px;
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.06);
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.brand img {
+    width: 62px;
+    height: 62px;
+    object-fit: contain;
+}
+
+.brand h2 {
+    font-size: 28px;
+    font-weight: 900;
+    letter-spacing: 1px;
+}
+
+.brand p {
+    font-size: 12px;
+    color: var(--muted);
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 800;
+    padding: 11px 17px;
+    border-radius: 30px;
+    transition: 0.2s;
+}
+
+nav a:hover,
+nav a.active {
+    background: var(--orange);
+    color: white;
+}
+
+/* HERO */
+
+.hero {
+    margin: 25px 4%;
+    min-height: 290px;
+    padding: 45px 25px;
+    border-radius: 30px;
+    background: linear-gradient(120deg, #fff 5%, #ffe5c8 100%);
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.06);
+}
+
+.hero-text {
+    position: relative;
+    z-index: 2;
+}
+
+.small-label {
+    display: inline-block;
+    background: #fff0df;
+    color: var(--orange-dark);
+    padding: 7px 16px;
+    border-radius: 30px;
+    font-size: 11px;
+    font-weight: 900;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+}
+
+.hero h1 {
+    font-size: clamp(32px, 5vw, 55px);
+    line-height: 1.08;
+    font-weight: 900;
+}
+
+.hero h1 span {
+    color: var(--orange);
+}
+
+.hero h2 {
+    margin-top: 13px;
+    font-size: clamp(17px, 2.5vw, 24px);
+}
+
+.hero p {
+    color: var(--muted);
+    margin-top: 8px;
+    font-weight: 700;
+}
+
+.hero-mascot {
+    position: absolute;
+    right: 5%;
+    bottom: 10px;
+    font-size: 90px;
+    opacity: 0.8;
+}
+
+.hero-decoration {
+    position: absolute;
+    color: var(--orange);
+    font-size: 50px;
+}
+
+.decoration-one {
+    left: 5%;
+    top: 20px;
+}
+
+.decoration-two {
+    right: 22%;
+    top: 25px;
+}
+
+/* SUMMARY */
+
+.summary {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin: 25px 4%;
+}
+
+.summary-card {
+    background: white;
+    border-radius: 20px;
+    padding: 22px 18px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    box-shadow: 0 4px 13px rgba(0,0,0,0.05);
+    border-bottom: 4px solid var(--orange);
+}
+
+.summary-icon {
+    width: 54px;
+    height: 54px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    background: #fff0df;
+    border-radius: 17px;
+    font-size: 27px;
+}
+
+.summary-card p {
+    color: var(--muted);
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.summary-card h2 {
+    font-size: 29px;
+    font-weight: 900;
+}
+
+.summary-card small {
+    color: var(--muted);
+    font-weight: 700;
+}
+
+/* RANKING */
+
+.ranking-section {
+    margin: 55px 4%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.section-tag {
+    display: inline-block;
+    background: #fff0df;
+    color: var(--orange-dark);
+    padding: 7px 16px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 900;
+}
+
+.section-heading h2 {
+    font-size: clamp(24px, 4vw, 34px);
+    margin-top: 12px;
+    font-weight: 900;
+}
+
+.section-heading p {
+    color: var(--muted);
+    margin-top: 5px;
+}
+
+.ranking-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.ranking-card {
+    background: white;
+    border-radius: 23px;
+    padding: 22px;
+    box-shadow: 0 5px 16px rgba(0,0,0,0.07);
+    border: 1px solid #e5e5e5;
+    min-width: 0;
+}
+
+.card-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 22px;
+}
+
+.card-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.card-title h3 {
+    font-size: 21px;
+    font-weight: 900;
+}
+
+.category-icon {
+    background: var(--orange);
+    color: white;
+    width: 43px;
+    height: 43px;
+    border-radius: 14px;
+    display: grid;
+    place-items: center;
+    font-size: 22px;
+}
+
+.school-count {
+    background: var(--orange);
+    color: white;
+    padding: 7px 13px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 900;
+    white-space: nowrap;
+}
+
+/* BAR CHART */
+
+.chart-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.chart-row {
+    display: grid;
+    grid-template-columns: 32px minmax(105px, 1.1fr) minmax(70px, 1.5fr) 35px;
+    align-items: center;
+    gap: 9px;
+}
+
+.rank-number {
+    width: 27px;
+    height: 27px;
+    border-radius: 50%;
+    background: #ededed;
+    display: grid;
+    place-items: center;
+    font-size: 12px;
+    font-weight: 900;
+}
+
+.rank-number.first {
+    background: #ffbd43;
+    color: #5a3500;
+}
+
+.rank-number.second {
+    background: #d7d7d7;
+    color: #333;
+}
+
+.rank-number.third {
+    background: #f2a36b;
+    color: #5d2b08;
+}
+
+.school-name {
+    font-size: 12px;
+    font-weight: 800;
+    overflow-wrap: anywhere;
+}
+
+.bar-background {
+    width: 100%;
+    height: 13px;
+    background: #ededed;
+    border-radius: 30px;
+    overflow: hidden;
+}
+
+.bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #ffad42, #f07813);
+    border-radius: 30px;
+    transition: width 0.8s ease;
+}
+
+.bar-value {
+    font-size: 13px;
+    font-weight: 900;
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+}
+
+.card-footer {
+    text-align: right;
+    margin-top: 20px;
+    color: var(--orange-dark);
+    font-size: 12px;
+    font-weight: 900;
+}
+
+/* NOTE */
+
+.note-section {
+    margin: 35px 4% 55px;
+    background: white;
+    border-radius: 20px;
+    padding: 25px;
+    display: flex;
+    gap: 18px;
+    align-items: flex-start;
+    box-shadow: 0 4px 13px rgba(0,0,0,0.05);
+}
+
+.note-icon {
+    font-size: 35px;
+    background: #fff0df;
+    padding: 12px;
+    border-radius: 15px;
+}
+
+.note-section h3 {
+    font-size: 20px;
+    margin-bottom: 6px;
+}
+
+.note-section p {
+    color: #666;
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+.note-section small {
+    display: block;
+    margin-top: 10px;
+    color: var(--orange-dark);
+    font-weight: 800;
+}
+
+/* FOOTER */
+
+footer {
+    background: #303030;
+    color: white;
+    padding: 30px 5%;
+    text-align: center;
+}
+
+.footer-brand {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    align-items: center;
+}
+
+.footer-brand strong {
+    color: #ffae48;
+    font-size: 25px;
+}
+
+.footer-brand span {
+    font-weight: 800;
+}
+
+footer p {
+    margin: 8px 0;
+    color: #ddd;
+}
+
+footer small {
+    color: #aaa;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+    .summary {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .ranking-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-mascot {
+        opacity: 0.2;
+    }
+}
+
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    nav a {
+        font-size: 12px;
+        padding: 9px 11px;
+    }
+
+    .brand h2 {
+        font-size: 24px;
+    }
+
+    .summary {
+        gap: 10px;
+    }
+
+    .summary-card {
+        padding: 14px 10px;
+        gap: 8px;
+    }
+
+    .summary-icon {
+        width: 40px;
+        height: 40px;
+        font-size: 20px;
+    }
+
+    .summary-card h2 {
+        font-size: 23px;
+    }
+
+    .summary-card p {
+        font-size: 11px;
+    }
+
+    .ranking-card {
+        padding: 15px 12px;
+    }
+
+    .card-title h3 {
+        font-size: 17px;
+    }
+
+    .chart-row {
+        grid-template-columns: 27px minmax(85px, 1fr) minmax(55px, 1.1fr) 25px;
+        gap: 6px;
+    }
+
+    .school-name {
+        font-size: 10px;
+    }
+
+    .bar-value {
+        font-size: 11px;
+    }
+
+    .note-section {
+        padding: 18px;
+    }
+}

@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ranking Sekolah CAMABA | UNRIKA</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="brand">
+            <img src="logo-unrika.png" alt="Logo UNRIKA"
+                 onerror="this.style.display='none'">
+            <div>
+                <h2>UNRIKA</h2>
+                <p>Universitas Riau Kepulauan</p>
+            </div>
+        </div>
+
+        <nav>
+            <a href="#beranda" class="active">⌂ Beranda</a>
+            <a href="#ranking">🏆 Peringkat</a>
+            <a href="#statistik">▥ Statistik</a>
+            <a href="#tentang">ⓘ Tentang</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="beranda">
+            <div class="hero-decoration decoration-one">✦</div>
+            <div class="hero-decoration decoration-two">✧</div>
+
+            <div class="hero-text">
+                <span class="small-label">DATA PENERIMAAN MAHASISWA BARU</span>
+                <h1>Ranking Sekolah<br><span>Asal CAMABA</span></h1>
+                <h2>Tahun Akademik 2026/2027 Ganjil</h2>
+                <p>Data Pendaftar Berdasarkan Sekolah Asal</p>
+            </div>
+
+            <div class="hero-mascot">🎓</div>
+        </section>
+
+        <section class="summary" id="statistik">
+            <div class="summary-card">
+                <div class="summary-icon">🏫</div>
+                <div>
+                    <p>Total Sekolah</p>
+                    <h2 id="totalSekolah">46</h2>
+                </div>
+            </div>
+
+            <div class="summary-card">
+                <div class="summary-icon">👥</div>
+                <div>
+                    <p>Total Pendaftar</p>
+                    <h2 id="totalPendaftar">566</h2>
+                </div>
+            </div>
+
+            <div class="summary-card">
+                <div class="summary-icon">🏆</div>
+                <div>
+                    <p>Sekolah Negeri</p>
+                    <h2>37</h2>
+                    <small>531 Pendaftar</small>
+                </div>
+            </div>
+
+            <div class="summary-card">
+                <div class="summary-icon">⭐</div>
+                <div>
+                    <p>Sekolah Swasta</p>
+                    <h2>9</h2>
+                    <small>35 Pendaftar</small>
+                </div>
+            </div>
+        </section>
+
+        <section class="ranking-section" id="ranking">
+            <div class="section-heading">
+                <span class="section-tag">🏅 HASIL PERINGKAT</span>
+                <h2>Ranking Sekolah Asal CAMABA</h2>
+                <p>Urutan sekolah berdasarkan jumlah data pendaftar terbanyak.</p>
+            </div>
+
+            <div class="ranking-grid" id="rankingContainer">
+                <!-- Grafik dibuat otomatis oleh JavaScript -->
+            </div>
+        </section>
+
+        <section class="note-section" id="tentang">
+            <div class="note-icon">📚</div>
+            <div>
+                <h3>Tentang Data</h3>
+                <p>
+                    Data menampilkan jumlah pendaftar berdasarkan sekolah asal
+                    pada Tahun Akademik 2026/2027 Ganjil.
+                    Peringkat disusun dari jumlah terbanyak hingga paling sedikit.
+                </p>
+                <small>
+                    Sumber: Data CAMABA 2026/2027 Ganjil per Sekolah.
+                    Universitas Riau Kepulauan (UNRIKA).
+                </small>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-brand">
+            <strong>UNRIKA</strong>
+            <span>Universitas Riau Kepulauan</span>
+        </div>
+        <p>Unggul, Kreatif, dan Mandiri</p>
+        <small>© 2026 UNRIKA · Ranking Sekolah Asal CAMABA</small>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
